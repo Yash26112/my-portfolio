@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b0f19;
+  color: #f5f7fa;
+  line-height: 1.6;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Navigation */
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 8%;
+
+  background: rgba(11, 15, 25, 0.95);
+  border-bottom: 1px solid #252b3a;
+}
+
+nav h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #ffffff;
+}
+
+nav div {
+  display: flex;
+  gap: 28px;
+}
+
+nav a {
+  color: #d8dee9;
+  text-decoration: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #6ea8fe;
+}
+
+/* Sections */
+
+section {
+  width: 84%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 90px 0;
+}
+
+section#home {
+  min-height: 85vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+#home h1 {
+  font-size: 64px;
+  margin: 0 0 10px;
+  color: #ffffff;
+}
+
+#home h2 {
+  font-size: 30px;
+  margin: 0 0 15px;
+  color: #6ea8fe;
+}
+
+#home p {
+  max-width: 700px;
+  font-size: 18px;
+  color: #b8c0cc;
+}
+
+/* Headings */
+
+section h2 {
+  font-size: 38px;
+  margin-bottom: 30px;
+}
+
+section h3 {
+  font-size: 23px;
+  margin-top: 35px;
+}
+
+/* Paragraphs */
+
+section p {
+  color: #b8c0cc;
+  max-width: 800px;
+}
+
+/* Links */
+
+a {
+  color: #6ea8fe;
+}
+
+/* Project cards */
+
+article {
+  background: #121826;
+  border: 1px solid #252b3a;
+  border-radius: 14px;
+  padding: 30px;
+  margin: 25px 0;
+  transition:
+    transform 0.3s,
+    border-color 0.3s;
+}
+
+article:hover {
+  transform: translateY(-5px);
+  border-color: #6ea8fe;
+}
+
+article h3 {
+  margin-top: 0;
+}
+
+/* Horizontal lines */
+
+hr {
+  border: none;
+  border-top: 1px solid #252b3a;
+  width: 84%;
+}
+
+/* Lists */
+
+li {
+  color: #b8c0cc;
+  margin-bottom: 10px;
+}
+
+/* Contact */
+
+#contact a {
+  color: #6ea8fe;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  section {
+    width: 90%;
+    padding: 60px 0;
+  }
+
+  #home h1 {
+    font-size: 44px;
+  }
+
+  #home h2 {
+    font-size: 24px;
+  }
+}
+/* =========================
+   SKILLS SECTION
+========================= */
+
+.section-intro {
+  max-width: 650px;
+  margin-bottom: 40px;
+  color: #b8c0cc;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #121826;
+  border: 1px solid #252b3a;
+  border-radius: 14px;
+  padding: 28px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-12px);
+  border-color: #6ea8fe;
+  box-shadow: 0 15px 40px rgba(110, 168, 254, 0.25);
+}
+
+.skill-icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.skill-card h3 {
+  margin: 0 0 12px;
+  font-size: 21px;
+}
+
+.skill-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================
+   MOBILE SKILLS
+========================= */
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.skill-card {
+  cursor: pointer;
+}
+
+.skill-card:hover {
+  transform: scale(1.05);
+  border-color: #6ea8fe;
+}
