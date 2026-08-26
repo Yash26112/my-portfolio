@@ -329,12 +329,7 @@ function App() {
 
           <p>ASP.NET • C • SQL Server • Bootstrap</p>
 
-          <a
-            href="/DRDO-Internship-Certificate.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="certificate-button"
-          >
+          <a href="/DRDO-Internship-Certificate.pdf" target="_blank">
             View Internship Certificate
           </a>
         </article>
@@ -436,7 +431,7 @@ function App() {
           📞 Phone: <a href="tel:7042481013">7042481013</a>
         </p>
 
-        <p>📧 Email: your-email@example.com</p>
+        <p>📧 Email: yashyadav358524@gmail.com</p>
 
         <p>
           🔗 LinkedIn:{" "}
